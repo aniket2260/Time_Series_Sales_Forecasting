@@ -1,0 +1,24 @@
+{
+  "feature_names": [
+    "item_id",
+    "day_of_week",
+    "month",
+    "day",
+    "is_weekend"
+  ],
+  "target_name": "price",
+  "training_rows": 109600,
+  "metrics": {
+    "mae": 4.2169724727557216e-14,
+    "mse": 4.632617436725533e-27,
+    "r2": 1.0,
+    "training_rows": 109600,
+    "feature_columns": [
+      "item_id",
+      "day_of_week",
+      "month",
+      "day",
+      "is_weekend"
+    ]
+  }
+}
